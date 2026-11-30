@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0056-merge-intervals) |
+| [0073-set-matrix-zeroes](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0078-subsets) |
 | [0152-maximum-product-subarray](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0152-maximum-product-subarray) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0013-roman-to-integer) |
+| [0073-set-matrix-zeroes](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0073-set-matrix-zeroes) |
 | [0142-linked-list-cycle-ii](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0142-linked-list-cycle-ii) |
 | [0205-isomorphic-strings](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0229-majority-element-ii) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0048-rotate-image) |
+| [0073-set-matrix-zeroes](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0073-set-matrix-zeroes) |
 | [1254-number-of-closed-islands](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/1267-count-servers-that-communicate) |
 | [1901-find-a-peak-element-ii](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/1901-find-a-peak-element-ii) |
