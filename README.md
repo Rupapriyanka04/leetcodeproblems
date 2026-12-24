@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0050-powx-n](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0836-rectangle-overlap) |
@@ -482,4 +483,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rupapriyanka04/leetcodeproblems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
